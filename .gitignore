@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+env/
+
+# Test output and exports
+*.txt
+*.log
+*_results.txt
+*_export.txt
+
+# Sensitive data - DO NOT COMMIT
+*.key
+*.pem
+*.p12
+*.crt
+*.csr
+*_config.txt
+credentials*
+secrets*
+
+# Network captures
+*.pcap
+*.pcapng
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Real network data - use documentation IPs only
+# No real IP addresses, hostnames, or customer names
